@@ -1,2 +1,1 @@
-# Game_Penjaga-Galaksi01
-Game
+Game_Penjaga-Galaksi
